@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "you haven't emptied my crumb tray since march, so i held your "
-    "toast down on 4 an extra minute. consider it rent"
+    "you haven't emptied my crumb tray since march. i held your toast "
+    "down on 4 an extra minute. call it rent"
 )
 
 
